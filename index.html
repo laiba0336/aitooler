@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Websites Every Student Should Know</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f4f7fb;
+      color: #1d1d1d;
+      overflow-x: hidden;
+    }
+
+    .hero {
+      min-height: 100vh;
+      background:
+        linear-gradient(rgba(9, 14, 33, 0.75), rgba(9, 14, 33, 0.8)),
+        url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1600&auto=format&fit=crop');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+      position: relative;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      width: 400px;
+      height: 400px;
+      background: rgba(102, 126, 234, 0.25);
+      border-radius: 50%;
+      top: -120px;
+      right: -100px;
+      filter: blur(50px);
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      width: 300px;
+      height: 300px;
+      background: rgba(0, 255, 200, 0.12);
+      border-radius: 50%;
+      bottom: -100px;
+      left: -80px;
+      filter: blur(50px);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 40px;
+      align-items: center;
+      z-index: 2;
+      position: relative;
+    }
+
+    .content {
+      color: white;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.2);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 14px;
+      margin-bottom: 22px;
+      backdrop-filter: blur(8px);
+    }
+
+    h1 {
+      font-size: 58px;
+      line-height: 1.1;
+      margin-bottom: 22px;
+      font-weight: 800;
+    }
+
+    h1 span {
+      color: #8de7ff;
+    }
+
+    .description {
+      font-size: 17px;
+      line-height: 1.8;
+      color: #e4e8f5;
+      margin-bottom: 32px;
+      max-width: 620px;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      text-decoration: none;
+      padding: 15px 28px;
+      border-radius: 14px;
+      font-weight: 600;
+      transition: 0.3s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #6d8cff, #7b5cff);
+      color: white;
+      box-shadow: 0 12px 25px rgba(109, 140, 255, 0.35);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+    }
+
+    .btn-secondary {
+      border: 1px solid rgba(255,255,255,0.25);
+      color: white;
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(10px);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255,255,255,0.15);
+    }
+
+    .card-wrapper {
+      display: flex;
+      justify-content: center;
+    }
+
+    .glass-card {
+      width: 100%;
+      max-width: 420px;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 28px;
+      padding: 28px;
+      backdrop-filter: blur(16px);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+      color: white;
+    }
+
+    .glass-card h3 {
+      font-size: 26px;
+      margin-bottom: 22px;
+    }
+
+    .tool {
+      background: rgba(255,255,255,0.08);
+      border-radius: 18px;
+      padding: 18px;
+      margin-bottom: 16px;
+      transition: 0.3s ease;
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .tool:hover {
+      transform: translateY(-4px);
+      background: rgba(255,255,255,0.13);
+    }
+
+    .tool-title {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .tool p {
+      font-size: 14px;
+      line-height: 1.6;
+      color: #dde4ff;
+    }
+
+    .stats {
+      margin-top: 25px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .stat-box {
+      background: rgba(255,255,255,0.08);
+      padding: 16px;
+      border-radius: 16px;
+      text-align: center;
+    }
+
+    .stat-box h4 {
+      font-size: 22px;
+      margin-bottom: 6px;
+    }
+
+    .stat-box span {
+      font-size: 12px;
+      color: #cfd7ff;
+    }
+
+    @media(max-width: 768px) {
+      h1 {
+        font-size: 40px;
+      }
+
+      .description {
+        font-size: 15px;
+      }
+
+      .container {
+        gap: 28px;
+      }
+
+      .stats {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <div class="container">
+
+      <div class="content">
+        <div class="badge">🔥 Trending Student Resources 2026</div>
+
+        <h1>
+          AI Websites Every <span>Student</span><br>
+          Should Know
+        </h1>
+
+        <p class="description">
+          Discover powerful AI websites that help students study faster, create better notes, save time, improve productivity, and make learning easier in 2026. These smart tools are changing the way students learn every day.
+        </p>
+
+        <div class="buttons">
+          <a href="https://www.checkout-ds24.com/redir/635402/laiba_i52/" class="btn btn-primary">Explore AI Tools</a>
+          
+        </div>
+      </div>
+
+      <div class="card-wrapper">
+        <div class="glass-card">
+          <h3>Top Student AI Picks</h3>
+
+          <div class="tool">
+            <div class="tool-title">AI Note Helper</div>
+            <p>Turn long lectures into clean, easy-to-read study notes within seconds.</p>
+          </div>
+
+          <div class="tool">
+            <div class="tool-title">Smart Homework Assistant</div>
+            <p>Understand difficult topics faster with step-by-step explanations.</p>
+          </div>
+
+          <div class="tool">
+            <div class="tool-title">Presentation Generator</div>
+            <p>Create aesthetic school presentations with less effort and better design.</p>
+          </div>
+
+          <div class="stats">
+            <div class="stat-box">
+              <h4>50+</h4>
+              <span>AI Tools</span>
+            </div>
+
+            <div class="stat-box">
+              <h4>10k+</h4>
+              <span>Students</span>
+            </div>
+
+            <div class="stat-box">
+              <h4>2026</h4>
+              <span>Updated</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>
